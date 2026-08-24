@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+</head>
+<body>
+    <section>
+      <div class="nav-bar">
+        <div class="flight-img">
+          <i class="ri-flight-takeoff-line"></i>
+          <h3>Flight Booking System</h3>
+        </div>
+        <div class="list">
+          <ul>
+            <li><a class="anchor" href="index.html">Home</a></li>
+            <li><a class="anchor " href="passenger.html">Passenger</a></li>
+            <li><a class="anchor " href="agency.html">Agency </a></li>
+            <li><a class="anchor" href="flight.html">Flight</a></li>
+            <li><a class="anchor " href="booking.html">Booking</a></li>
+            <li><a class="anchor active" href="reports.html">Reports</a></li>
+          </ul>
+        </div>
+        <div class="image-btn">
+          <button>
+            <i class="ri-user-fill"></i>
+            Login
+          </button>
+        </div>
+      </div>
+
+      <!-- passenger details -->
+      <div class="main2">
+        <div class="pass-profile">
+          <i class="ri-user-line" style="font-size: 35px; color: #01224e"></i>
+          <div class="passen-heading">
+            <h3>Reports Management</h3>
+            <p>Add, View , Update and Manage Reports Details</p>
+          </div>
+        </div>
+
+        <div class="passenger-card">
+          <h3 class="heading">Generate Reports</h3>
+          <div class="add-passenger">
+            <div class="passengr-form">
+              <label for="t-passenger">Total Passenger</label>
+              <div class="input-box">
+                <i class="ri-user-line"></i>
+                <input type="number" id="t-passenger" placeholder="Total Passenger" />
+              </div>
+            </div>
+
+            <div class="passengr-form">
+              <label for="t-agencies">Total Agencies</label>
+              <div class="input-box">
+             <i class="ri-building-line"></i>
+                <input type="number" id="t-agencies" placeholder="Total Agencies" />
+              </div>
+            </div>
+
+
+            <div class="passengr-form">
+              <label for="t-flight">Total Flight</label>
+              <div class="input-box">
+              <i class="ri-flight-takeoff-line"></i>
+              <input type="numberq" id="t-flight" placeholder="Total Flight" />
+              
+            </div>
+            </div>
+
+           <div class="passengr-form">
+              <label for="t-booking">Total Booking</label>
+              <div class="input-box">
+               <i class="ri-booklet-line"></i> 
+                <input type="number"  id="t-booking" placeholder="Total Booking" />
+                
+              </div>
+            </div>
+
+           
+
+           
+
+           
+
+           
+
+          </div>
+          <div class="save-btn">
+            <button class="btn-1">
+              <i class="ri-file-chart-line"></i>
+              Generate Reports
+            </button >
+            <button type="reset" class="btn-2">
+              <i class="ri-refresh-line"></i>
+              Reset
+            </button>
+           </div> 
+        </div>
+      </div>
+    </section>
+</body>
+</html>

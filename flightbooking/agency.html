@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+</head>
+<body>
+    <section>
+      <div class="nav-bar">
+        <div class="flight-img">
+          <i class="ri-flight-takeoff-line"></i>
+          <h3>Flight Booking System</h3>
+        </div>
+        <div class="list">
+          <ul>
+            <li><a class="anchor" href="index.html">Home</a></li>
+            <li><a class="anchor " href="passenger.html">Passenger</a></li>
+            <li><a class="anchor active" href="agency.html">Agency </a></li>
+            <li><a class="anchor" href="flight.html">Flight</a></li>
+            <li><a class="anchor" href="booking.html">Booking</a></li>
+            <li><a class="anchor" href="reports.html">Reports</a></li>
+          </ul>
+        </div>
+        <div class="image-btn">
+          <button>
+            <i class="ri-user-fill"></i>
+            Login
+          </button>
+        </div>
+      </div>
+
+      <!-- passenger details -->
+      <div class="main2">
+        <div class="pass-profile">
+          <i class="ri-user-line" style="font-size: 35px; color: #01224e"></i>
+          <div class="passen-heading">
+            <h3>Agency Management</h3>
+            <p>Add, View , Update and Manage Agency Details</p>
+          </div>
+        </div>
+
+        <div class="passenger-card">
+          <h3 class="heading">Add New Agency</h3>
+          <div class="add-passenger">
+            <div class="passengr-form">
+              <label for="Id">Agency ID</label>
+              <div class="input-box">
+                <i class="ri-building-line"></i> 
+                <input type="text" id="Id" placeholder="Enter Agency ID" />
+              </div>
+            </div>
+
+            <div class="passengr-form">
+              <label for="name">Agency Name</label>
+              <div class="input-box">
+               <i class="ri-community-line"></i>
+                <input type="text" id="name" placeholder="Enter Name" />
+              </div>
+            </div>
+
+            <div class="passengr-form">
+              <label for="sex">Manager Name</label>
+              <div class="input-box">
+                <i class="ri-user-line"></i>
+                <input type="text" id="sex" placeholder="Enter Name" />
+                
+              </div>
+            </div>
+
+           
+
+            <div class="passengr-form">
+              <label for="phone-no">Phone Number</label>
+              <div class="input-box">
+                <i class="ri-phone-line"></i>
+                <input type="number" id="phone-no" placeholder="Enter Phone Number" />
+              </div>
+            </div>
+
+            <div class="passengr-form">
+              <label for="mail">Email</label>
+              <div class="input-box">
+                <i class="ri-mail-line"></i>
+                <input type="email" id="mail" placeholder="Enter Email" />
+              </div>
+            </div>
+
+            <div class="passengr-form">
+              <label for="addres">Address</label>
+              <div class="input-box">
+               <i class="ri-map-pin-line"></i>
+                <input type="text" id="addres" placeholder="Enter Address" />
+              </div>
+            </div>
+
+            <div class="passengr-form">
+              <label for="city">City</label>
+              <div class="input-box">
+                <i class="ri-building-line"></i>
+                <input list="cities" id="city" placeholder="Enter City" />
+                <datalist id="cities">
+                  <option value="GAYA"></option>
+                  <option value="PATNA"></option>
+                  <option value="AURANGABAD"></option>
+                  <option value="RAFIGANJ"></option>
+                  <option value="PLAMU"></option>
+                </datalist>
+              </div>
+            </div>
+
+            <div class="passengr-form">
+              <label for="agency">Agency Type</label>
+              <div class="input-box">
+                <i class="ri-global-line"></i>
+                <input type="text" id="agency" placeholder="Enter Agency type" />
+              </div>
+            </div>
+
+           
+
+          </div>
+          <div class="save-btn">
+            <button class="btn-1">
+              <i class="ri-save-line"></i>
+              Save Agency
+            </button >
+            <button type="reset" class="btn-2">
+              <i class="ri-refresh-line"></i>
+              Reset
+            </button>
+           </div> 
+        </div>
+      </div>
+    </section>
+</body>
+</html>
